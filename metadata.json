@@ -1,0 +1,6 @@
+{
+  "name": "شاکر سادات",
+  "description": "د شاکر سادات ساختماني شرکت د پروژو، کارکوونکو، ورځنیو مصارفو او مالي تایید مدیریت اپلیکیشن",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
